@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="https://podbuddyapp.com/assets/img/app-icon-1024.png" width="112" alt="PodBuddy">
+  <img src="https://podbuddyapp.com/assets/img/app-icon-1024-20261220.png" width="112" alt="PodBuddy">
 </p>
 
 <h1 align="center">PodBuddy</h1>
 
 <p align="center">
   <strong>macOS 上的 iPod Classic 音乐管理器，无需 iTunes。</strong><br>
-  导入与转换音乐、补齐标签和封面、管理播放列表、备份并修复曲库。
+  本地曲库、播放、播客、有声书和 iPod 管理，一个应用。
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="https://podbuddyapp.com/assets/shots/01-device.png" width="820" alt="PodBuddy 的 iPod 音乐管理页">
+  <img src="https://podbuddyapp.com/assets/shots/music-light-20261220.png" width="820" alt="PodBuddy 的 iPod 音乐管理页">
 </p>
 
 > **这是产品与发布仓库。** PodBuddy 是专有软件，源码不在这里公开。此仓库只包含
@@ -40,12 +40,16 @@
 
 ## 能做什么
 
+- 本地音乐库：封面网格、列表或 Cover Flow；搜索、排序、筛选和多选
+- 本地与 iPod 曲目都能编辑标签；按需匹配歌词
+- 音乐、播客和有声书的播放条与顶栏迷你播放器；有声书支持章节查看与跳转
 - 本地音乐导入，导入前检查重复项
 - 格式转换：mp3、m4a、aiff、wav 原样复制；FLAC 等无损源转成 16 位 ALAC，
   采样率最高 48 kHz；OGG、Opus 等有损源转成 AAC 256 kbps。原文件不会被改动。
 - 可选的标签和内嵌封面补全；不覆盖文件里已有的标签
 - 设备曲库与播放列表管理：新建、改名、删除、加歌、移出
 - 播客、有声书、视频和照片
+- 回收站：删除的 iPod 文件保留 7 天
 - 备份与还原：默认包含设备信息、iTunesDB、播放列表和封面，音乐文件可选
 - 曲库修复：清理没有索引记录的文件、断开失效记录，并重新校验数据库
 

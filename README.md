@@ -1,13 +1,12 @@
 <p align="center">
-  <img src="https://podbuddyapp.com/assets/img/app-icon-1024.png" width="112" alt="PodBuddy">
+  <img src="https://podbuddyapp.com/assets/img/app-icon-1024-20261220.png" width="112" alt="PodBuddy">
 </p>
 
 <h1 align="center">PodBuddy</h1>
 
 <p align="center">
   <strong>iPod Classic management on macOS, without iTunes.</strong><br>
-  Import and convert music, complete tags and artwork, manage playlists, back up
-  and repair the library.
+  A local music library, playback, podcasts, audiobooks and iPod management in one app.
 </p>
 
 <p align="center">
@@ -19,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="https://podbuddyapp.com/assets/shots/01-device.png" width="820" alt="PodBuddy's iPod music management page">
+  <img src="https://podbuddyapp.com/assets/shots/music-light-20261220.png" width="820" alt="PodBuddy's iPod music management page">
 </p>
 
 > **This is the product and release repository.** PodBuddy is proprietary software.
@@ -44,6 +43,9 @@ first-launch instructions.
 
 ## What it does
 
+- Local music library with cover grid, list or Cover Flow, search, sorting, filters and multi-select
+- Tag editing for local files and iPod tracks; optional lyrics matching
+- A player bar and top-bar mini player for music, podcasts and audiobooks; audiobook chapters can be viewed and jumped to
 - Local music import with duplicate checks
 - Format conversion: mp3, m4a, aiff and wav are copied as-is; lossless sources
   such as FLAC become 16-bit ALAC at up to 48 kHz; lossy sources such as OGG
@@ -52,6 +54,7 @@ first-launch instructions.
   overwritten
 - Device library and playlist management: create, rename, delete, add and remove
 - Podcasts, audiobooks, videos and photos
+- Seven-day trash for deleted iPod files
 - Backup and restore: device information, iTunesDB, playlists and artwork by
   default; music files are optional
 - Library repair: clean files with no index entry, disconnect broken records
