@@ -1,0 +1,78 @@
+name: Bug report
+description: Report a reproducible problem in PodBuddy.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please remove personal music, account credentials, personal paths and other sensitive data from logs and screenshots before posting.
+  - type: input
+    id: podbuddy-version
+    attributes:
+      label: PodBuddy version
+      description: Shown at the bottom-left of the app.
+      placeholder: "1.21.107"
+    validations:
+      required: true
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version and Mac type
+      placeholder: "macOS 15.2, Apple Silicon / Intel"
+    validations:
+      required: true
+  - type: dropdown
+    id: ipod-model
+    attributes:
+      label: iPod model
+      options:
+        - iPod Classic 6th generation
+        - iPod Classic 7th generation
+        - Other / not sure
+    validations:
+      required: true
+  - type: input
+    id: capacity
+    attributes:
+      label: iPod capacity or model number
+      placeholder: "160 GB / other"
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Numbered steps, starting from a connected iPod.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+      description: Include the exact message shown on screen. Do not paste credentials or full private paths.
+    validations:
+      required: true
+  - type: checkboxes
+    id: backup
+    attributes:
+      label: Before you changed the iPod library, did you make a backup?
+      options:
+        - label: I have a backup that I can restore.
+        - label: I did not make a backup, or I am not sure.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues for the same problem.
+          required: true
+        - label: I follow the instructions and the app did not bypass account rights or protected audio.
+          required: true

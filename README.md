@@ -1,0 +1,90 @@
+<p align="center">
+  <img src="https://podbuddyapp.com/assets/img/app-icon-1024.png" width="112" alt="PodBuddy">
+</p>
+
+<h1 align="center">PodBuddy</h1>
+
+<p align="center">
+  <strong>iPod Classic management on macOS, without iTunes.</strong><br>
+  Import and convert music, complete tags and artwork, manage playlists, back up
+  and repair the library.
+</p>
+
+<p align="center">
+  <a href="https://podbuddyapp.com/en">Website</a> ·
+  <a href="https://podbuddyapp.com/guides/en/">Guides</a> ·
+  <a href="../../releases/latest">Download</a> ·
+  <a href="https://podbuddyapp.com/about/en/">About</a> ·
+  <a href="README.zh-CN.md">简体中文</a>
+</p>
+
+<p align="center">
+  <img src="https://podbuddyapp.com/assets/shots/01-device.png" width="820" alt="PodBuddy's iPod music management page">
+</p>
+
+> **This is the product and release repository.** PodBuddy is proprietary software.
+> The source code is not published here. This repository contains the product page,
+> license documents and release builds only.
+
+## Download
+
+Download the latest macOS build from [Releases](../../releases/latest).
+Each release lists the version, requirements, checksums and user-facing changes.
+If the download does not resolve, check the [website](https://podbuddyapp.com/en).
+
+## Requirements
+
+- macOS 13 or later
+- iPod Classic 6th or 7th generation
+
+Other iPod models have not been tested on real hardware and are not supported.
+The current build is ad-hoc signed and not notarized. See the
+[install notes](https://podbuddyapp.com/guides/en/ipod-classic-mac-sync/) for
+first-launch instructions.
+
+## What it does
+
+- Local music import with duplicate checks
+- Format conversion: mp3, m4a, aiff and wav are copied as-is; lossless sources
+  such as FLAC become 16-bit ALAC at up to 48 kHz; lossy sources such as OGG
+  and Opus become AAC at 256 kbps. Original files are untouched.
+- Optional metadata and embedded-artwork completion; existing tags are not
+  overwritten
+- Device library and playlist management: create, rename, delete, add and remove
+- Podcasts, audiobooks, videos and photos
+- Backup and restore: device information, iTunesDB, playlists and artwork by
+  default; music files are optional
+- Library repair: clean files with no index entry, disconnect broken records
+  and verify the database again
+
+## Important limits
+
+- PodBuddy does not bypass account rights, paywalls or protected audio.
+- Library repair is not data recovery and does not repair hardware damage.
+- Only music you legally own should be used with the app.
+- Back up before changing the library. Backups do not include music files by
+  default.
+
+## Guides
+
+- [Put music on an iPod Classic from a Mac](https://podbuddyapp.com/guides/en/ipod-classic-mac-sync/)
+- [Does the iPod Classic support FLAC?](https://podbuddyapp.com/guides/en/ipod-classic-flac-formats/)
+- [Album artwork not showing](https://podbuddyapp.com/guides/en/ipod-classic-artwork/)
+- [Library repair](https://podbuddyapp.com/guides/en/ipod-classic-repair/)
+- [Backup and restore](https://podbuddyapp.com/guides/en/ipod-classic-backup/)
+- [Choosing an iPod Classic manager](https://podbuddyapp.com/guides/en/ipod-classic-alternatives/)
+
+## Feedback
+
+Use [Issues](../../issues/new/choose) for reproducible bugs, compatibility
+reports and feature requests. Do not upload personal music, account credentials
+or other sensitive data. For device problems, include the iPod model, macOS
+version, PodBuddy version, steps and the message on screen.
+
+## License
+
+PodBuddy is proprietary software. See [LICENSE](LICENSE) and
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Versions 1.0.0–1.4.0 were
+released under the MIT License; the current license applies from 1.5.0 onward.
+
+Not affiliated with Apple. iPod is a trademark of Apple Inc.

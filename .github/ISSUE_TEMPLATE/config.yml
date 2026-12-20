@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: PodBuddy guides
+    url: https://podbuddyapp.com/guides/en/
+    about: Setup, formats, artwork, backup and repair guides.
+  - name: PodBuddy website
+    url: https://podbuddyapp.com/en
+    about: Download the app, read the feature overview and system requirements.

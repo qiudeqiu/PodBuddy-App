@@ -1,0 +1,34 @@
+name: Feature request
+description: Suggest a new workflow or an improvement to an existing one.
+title: "[Feature] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please describe the job you want to finish, not only the button you want added. Check the [guides](https://podbuddyapp.com/guides/en/) first; some questions are already answered there.
+  - type: textarea
+    id: job
+    attributes:
+      label: What are you trying to do?
+      description: Include the iPod model and why the current workflow does not fit.
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: What happens now?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What would a useful result look like?
+    validations:
+      required: true
+  - type: checkboxes
+    id: relevant
+    attributes:
+      label: Scope
+      options:
+        - label: This affects iPod Classic 6th/7th generation on macOS 13+.
+        - label: This would require a paid account or platform feature that I understand PodBuddy does not bypass.
