@@ -13,8 +13,7 @@
   <a href="https://podbuddyapp.com/en">Website</a> ·
   <a href="https://podbuddyapp.com/guides/en/">Guides</a> ·
   <a href="../../releases/latest">Download</a> ·
-  <a href="https://podbuddyapp.com/about/en/">About</a> ·
-  <a href="README.zh-CN.md">简体中文</a>
+  <a href="https://podbuddyapp.com/about/en/">About</a>
 </p>
 
 <p align="center">
@@ -59,6 +58,12 @@ first-launch instructions.
   default; music files are optional
 - Library repair: clean files with no index entry, disconnect broken records
   and verify the database again
+
+## Free and Pro
+
+The free edition includes local content (music, podcasts, audiobooks, videos and photos), iPod management, and the cover grid and list views.
+
+Pro adds the full artwork display set (Cover Flow, CD case, cover strip and stacked layouts) and streaming music, video and audiobooks with caching, conversion and import to the iPod. Try Pro free for seven days, then buy it once; there is no subscription.
 
 ## Important limits
 
