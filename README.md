@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="https://podbuddyapp.com/assets/shots/music-light-20261220.png" width="820" alt="PodBuddy's iPod music management page">
+  <img src="https://podbuddyapp.com/assets/shots/music-light-real-20261220.png" width="820" alt="PodBuddy's iPod music management page">
 </p>
 
 > **This is the product and release repository.** PodBuddy is proprietary software.
