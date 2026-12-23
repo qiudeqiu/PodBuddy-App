@@ -3,6 +3,13 @@
 This file covers user-visible changes to PodBuddy. Earlier builds and their
 release notes are available on the Releases page.
 
+## [1.22.1] — 2026-12-23
+
+### Fixes
+
+- Podcast caching progress now advances while the current episode is downloading.
+- Fixed the Add buttons on the music, podcast, audiobook, video and photo pages not opening the file picker after an app-icon change.
+
 ## [1.22.0] — 2026-12-23
 
 ### New
