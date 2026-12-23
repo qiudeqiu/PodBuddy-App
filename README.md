@@ -13,7 +13,8 @@
   <a href="https://podbuddyapp.com/en">Website</a> ·
   <a href="https://podbuddyapp.com/guides/en/">Guides</a> ·
   <a href="../../releases/latest">Download</a> ·
-  <a href="https://podbuddyapp.com/about/en/">About</a>
+  <a href="https://podbuddyapp.com/about/en/">About</a> ·
+  <a href="CHANGELOG.md">Changelog</a>
 </p>
 
 <p align="center">
@@ -36,9 +37,22 @@ If the download does not resolve, check the [website](https://podbuddyapp.com/en
 - iPod Classic 6th or 7th generation
 
 Other iPod models have not been tested on real hardware and are not supported.
-The current build is ad-hoc signed and not notarized. See the
+The 1.22.0 build is signed with a Developer ID and notarized by Apple. macOS checks
+the notarization ticket the first time you open it, so keep an internet connection
+for that first launch. See the
 [install notes](https://podbuddyapp.com/guides/en/ipod-classic-mac-sync/) for
-first-launch instructions.
+first-launch help.
+
+## What's new in 1.22.0
+
+- Seven-day trial and Pro activation codes; first activation needs internet, then the license is verified on this Mac.
+- Check for app updates from Settings → About.
+- Ten app icon choices, including Follow System.
+- Install, update and remove streaming source integrations.
+- Cover Flow, cover grid and list views for local music, iPod music, podcasts and audiobooks.
+- Unified styling across Settings, Pro, About and device-management pages.
+
+See [CHANGELOG.md](CHANGELOG.md) for the full user-facing change list.
 
 ## What it does
 
@@ -63,7 +77,7 @@ first-launch instructions.
 
 The free edition includes local content (music, podcasts, audiobooks, videos and photos), iPod management, and the cover grid and list views.
 
-Pro adds the full artwork display set (Cover Flow, CD case, cover strip and stacked layouts) and streaming music, video and audiobooks with caching, conversion and import to the iPod. Try Pro free for seven days, then buy it once; there is no subscription.
+Pro adds the full artwork display set (Cover Flow, CD case, cover strip and stacked layouts) and streaming music, video and audiobooks with caching, conversion and import to the iPod. Try Pro free for seven days. During the public beta, Pro is unlocked with an activation code; online purchase is not open yet. There is no subscription.
 
 ## Important limits
 

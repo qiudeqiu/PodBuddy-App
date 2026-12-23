@@ -1,0 +1,24 @@
+# Changelog
+
+This file covers user-visible changes to PodBuddy. Earlier builds and their
+release notes are available on the Releases page.
+
+## [1.22.0] — 2026-12-23
+
+### New
+
+- Seven-day free trial and Pro activation codes. First activation needs internet; the license is verified offline afterwards.
+- Check for app updates from Settings → About.
+- Ten app icon choices, including Follow System.
+- Install, update and remove streaming source integrations.
+- Cover Flow, cover grid and list views for local music, iPod music, podcasts and audiobooks.
+
+### Interface
+
+- Unified glass styling, typography and icons across Settings, Pro, About and device-management pages.
+- Music lists and grids can group by album, artist and more.
+
+### Important
+
+- 1.22.0 is signed with a Developer ID and notarized by Apple. First launch needs internet to check the notarization ticket.
+- Pro activation codes are bound to the buyer's email; the license is checked on this Mac and by the activation service.
