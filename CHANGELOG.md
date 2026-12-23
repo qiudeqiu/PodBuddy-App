@@ -15,6 +15,7 @@ release notes are available on the Releases page.
 
 ### Interface
 
+- New PodBuddy mark and two-line wordmark, plus a full-height glass sidebar in light and dark themes.
 - Unified glass styling, typography and icons across Settings, Pro, About and device-management pages.
 - Music lists and grids can group by album, artist and more.
 

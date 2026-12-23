@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://podbuddyapp.com/assets/img/app-icon-1024-20261220.png" width="112" alt="PodBuddy">
+  <img src="https://podbuddyapp.com/assets/img/app-icon-1024-20261223.png" width="112" alt="PodBuddy">
 </p>
 
 <h1 align="center">PodBuddy</h1>
@@ -18,12 +18,14 @@
 </p>
 
 <p align="center">
-  <img src="https://podbuddyapp.com/assets/shots/music-light-real-20261220.png" width="820" alt="PodBuddy's iPod music management page">
+  <img src="https://podbuddyapp.com/assets/shots/cdbox-dark-20261223.png" width="900" alt="PodBuddy 1.22.0 in dark mode: the CD-case cover-flow view filled with album discs">
 </p>
 
 > **This is the product and release repository.** PodBuddy is proprietary software.
 > The source code is not published here. This repository contains the product page,
 > license documents and release builds only.
+
+**1.22.0 · public beta · Developer ID signed and notarized by Apple.**
 
 ## Download
 
@@ -43,20 +45,37 @@ for that first launch. See the
 [install notes](https://podbuddyapp.com/guides/en/ipod-classic-mac-sync/) for
 first-launch help.
 
-## What's new in 1.22.0
+## New in 1.22.0
 
-- Seven-day trial and Pro activation codes; first activation needs internet, then the license is verified on this Mac.
-- Check for app updates from Settings → About.
-- Ten app icon choices, including Follow System.
-- Install, update and remove streaming source integrations.
-- Cover Flow, cover grid and list views for local music, iPod music, podcasts and audiobooks.
-- Unified styling across Settings, Pro, About and device-management pages.
+- **A new PodBuddy.** A full-height glass sidebar, the new two-line PodBuddy wordmark,
+  a darker interface and ten app-icon colorways — with light and dark themes.
+- **CD-case cover flow.** Transparent CD cases with printed discs and spine art join
+  Cover Flow, cover strip and stacked views for your music library.
+- **Free trial and Pro activation.** Try Pro free for seven days; first activation
+  needs internet and the license is verified on this Mac afterwards.
+- **App updates.** Check for a new version from Settings → About.
+- **Optional streaming sources.** Install, update or remove the NetEase Cloud Music
+  and Bilibili sources in Settings.
+- **A more flexible library.** Group music and cover grids by album, artist and more;
+  podcasts, audiobooks, video and photos each have their own workspace.
 
-See [CHANGELOG.md](CHANGELOG.md) for the full user-facing change list.
+See [CHANGELOG.md](CHANGELOG.md) for the full user-facing list.
+
+## A closer look
+
+<p align="center">
+  <img src="https://podbuddyapp.com/assets/shots/music-grid-dark-20261223.png" width="900" alt="PodBuddy 1.22.0 dark local music library with cover grid, search, sorting and filters">
+</p>
+<p align="center"><sub>Your local library, podcast subscriptions and iPod music share one search, sort and layout system.</sub></p>
+
+<p align="center">
+  <img src="https://podbuddyapp.com/assets/shots/podcasts-dark-20261223.png" width="900" alt="PodBuddy 1.22.0 dark podcast management with subscriptions, show tiles and an episode list">
+</p>
+<p align="center"><sub>Podcast subscriptions with show covers, episode lists and one-click import to the iPod.</sub></p>
 
 ## What it does
 
-- Local music library with cover grid, list or Cover Flow, search, sorting, filters and multi-select
+- Local music library with cover grid, list, Cover Flow and CD-case layouts; search, sorting, filters and multi-select
 - Tag editing for local files and iPod tracks; optional lyrics matching
 - A player bar and top-bar mini player for music, podcasts and audiobooks; audiobook chapters can be viewed and jumped to
 - Local music import with duplicate checks
@@ -66,7 +85,7 @@ See [CHANGELOG.md](CHANGELOG.md) for the full user-facing change list.
 - Optional metadata and embedded-artwork completion; existing tags are not
   overwritten
 - Device library and playlist management: create, rename, delete, add and remove
-- Podcasts, audiobooks, videos and photos
+- Podcasts with subscriptions, show artwork and episode lists; audiobooks, videos and photos
 - Seven-day trash for deleted iPod files
 - Backup and restore: device information, iTunesDB, playlists and artwork by
   default; music files are optional
