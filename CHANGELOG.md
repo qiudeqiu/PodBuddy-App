@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.22.3] — 2026-12-23
+
+### Improved
+
+- The startup screen displays the subtitle “iPod多媒体内容管理助手” with clear spacing below the PodBuddy wordmark.
+
 ## [1.22.2] — 2026-12-23
 
 ### New
