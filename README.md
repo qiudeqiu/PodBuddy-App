@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://podbuddyapp.com/en">Website</a> ·
   <a href="https://podbuddyapp.com/guides/en/">Guides</a> ·
-  <a href="../../releases/latest">Download</a> ·
+  <a href="https://download.podbuddyapp.com/PodBuddy-1.22.0-macOS.dmg">Download</a> ·
   <a href="https://podbuddyapp.com/about/en/">About</a> ·
   <a href="CHANGELOG.md">Changelog</a>
 </p>
@@ -29,7 +29,7 @@
 
 ## Download
 
-Download the latest macOS build from [Releases](../../releases/latest).
+Download [PodBuddy-1.22.0-macOS.dmg](https://download.podbuddyapp.com/PodBuddy-1.22.0-macOS.dmg).
 Each release lists the version, requirements, checksums and user-facing changes.
 If the download does not resolve, check the [website](https://podbuddyapp.com/en).
 
