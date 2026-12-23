@@ -25,7 +25,7 @@
 > The source code is not published here. This repository contains the product page,
 > license documents and release builds only.
 
-**1.22.0 · public beta · Developer ID signed and notarized by Apple.**
+**1.22.0 · Developer ID signed and notarized by Apple.**
 
 ## Download
 
@@ -54,8 +54,8 @@ first-launch help.
 - **Free trial and Pro activation.** Try Pro free for seven days; first activation
   needs internet and the license is verified on this Mac afterwards.
 - **App updates.** Check for a new version from Settings → About.
-- **Optional streaming sources.** Install, update or remove the NetEase Cloud Music
-  and Bilibili sources in Settings.
+- **Streaming content plugins.** Support for mainstream streaming content plugins; install,
+  update or remove them in Settings.
 - **A more flexible library.** Group music and cover grids by album, artist and more;
   podcasts, audiobooks, video and photos each have their own workspace.
 
@@ -96,7 +96,7 @@ See [CHANGELOG.md](CHANGELOG.md) for the full user-facing list.
 
 The free edition includes local content (music, podcasts, audiobooks, videos and photos), iPod management, and the cover grid and list views.
 
-Pro adds the full artwork display set (Cover Flow, CD case, cover strip and stacked layouts) and streaming music, video and audiobooks with caching, conversion and import to the iPod. Try Pro free for seven days. During the public beta, Pro is unlocked with an activation code; online purchase is not open yet. There is no subscription.
+Pro adds the full artwork display set (Cover Flow, CD case, cover strip and stacked layouts) and mainstream streaming content plugin support for caching, conversion and import to the iPod. Try Pro free for seven days. There is no subscription.
 
 ## Important limits
 
