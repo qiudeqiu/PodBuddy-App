@@ -12,24 +12,24 @@
 <p align="center">
   <a href="https://podbuddyapp.com/en">Website</a> ·
   <a href="https://podbuddyapp.com/guides/en/">Guides</a> ·
-  <a href="https://download.podbuddyapp.com/PodBuddy-1.22.1-macOS.dmg">Download</a> ·
+  <a href="https://download.podbuddyapp.com/PodBuddy-1.22.2-macOS.dmg">Download</a> ·
   <a href="https://podbuddyapp.com/about/en/">About</a> ·
   <a href="CHANGELOG.md">Changelog</a>
 </p>
 
 <p align="center">
-  <img src="https://podbuddyapp.com/assets/shots/cdbox-dark-20261223.png" width="900" alt="PodBuddy 1.22.1 in dark mode: the CD-case cover-flow view filled with album discs">
+  <img src="https://podbuddyapp.com/assets/shots/cdbox-dark-20261223.png" width="900" alt="PodBuddy 1.22.2 in dark mode: the CD-case cover-flow view filled with album discs">
 </p>
 
 > **This is the product and release repository.** PodBuddy is proprietary software.
 > The source code is not published here. This repository contains the product page,
 > license documents and release builds only.
 
-**1.22.1 · Developer ID signed and notarized by Apple.**
+**1.22.2 · Developer ID signed and notarized by Apple.**
 
 ## Download
 
-Download [PodBuddy-1.22.1-macOS.dmg](https://download.podbuddyapp.com/PodBuddy-1.22.1-macOS.dmg).
+Download [PodBuddy-1.22.2-macOS.dmg](https://download.podbuddyapp.com/PodBuddy-1.22.2-macOS.dmg).
 Each release lists the version, requirements, checksums and user-facing changes.
 If the download does not resolve, check the [website](https://podbuddyapp.com/en).
 
@@ -39,16 +39,19 @@ If the download does not resolve, check the [website](https://podbuddyapp.com/en
 - iPod Classic 6th or 7th generation
 
 Other iPod models have not been tested on real hardware and are not supported.
-The 1.22.1 build is signed with a Developer ID and notarized by Apple. macOS checks
+The 1.22.2 build is signed with a Developer ID and notarized by Apple. macOS checks
 the notarization ticket the first time you open it, so keep an internet connection
 for that first launch. See the
 [install notes](https://podbuddyapp.com/guides/en/ipod-classic-mac-sync/) for
 first-launch help.
 
-## Fixed in 1.22.1
+## New in 1.22.2
 
-- Podcast caching now shows live progress while the current episode is downloading.
-- The Add buttons on the music, podcast, audiobook, video and photo pages now open the file picker after changing the app icon.
+- **Import a whole music folder.** Add Music can now recognize the albums in a folder, with track counts and destinations shown before you confirm.
+- **Choose what to add.** When a folder contains multiple albums, select the albums you want and set a cover for each one. Choose original folder names or suggested names.
+- **Cover choices.** Use a local folder image or match a cover from several online sources.
+- **Album details in a side panel.** Read a local album's tracks on the right, view a track's details and return to the album. Change Cover now offers a local image or an online match.
+- Adding local music, podcasts, audiobooks or videos now shows whether files will be copied or moved, with their original and resulting paths.
 
 ## New in 1.22.0
 
@@ -69,12 +72,12 @@ See [CHANGELOG.md](CHANGELOG.md) for the full user-facing list.
 ## A closer look
 
 <p align="center">
-  <img src="https://podbuddyapp.com/assets/shots/music-grid-dark-20261223.png" width="900" alt="PodBuddy 1.22.1 dark local music library with cover grid, search, sorting and filters">
+  <img src="https://podbuddyapp.com/assets/shots/music-grid-dark-20261223.png" width="900" alt="PodBuddy 1.22.2 dark local music library with cover grid, search, sorting and filters">
 </p>
 <p align="center"><sub>Your local library, podcast subscriptions and iPod music share one search, sort and layout system.</sub></p>
 
 <p align="center">
-  <img src="https://podbuddyapp.com/assets/shots/podcasts-dark-20261223.png" width="900" alt="PodBuddy 1.22.1 dark podcast management with subscriptions, show tiles and an episode list">
+  <img src="https://podbuddyapp.com/assets/shots/podcasts-dark-20261223.png" width="900" alt="PodBuddy 1.22.2 dark podcast management with subscriptions, show tiles and an episode list">
 </p>
 <p align="center"><sub>Podcast subscriptions with show covers, episode lists and one-click import to the iPod.</sub></p>
 

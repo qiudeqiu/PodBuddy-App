@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.22.2] — 2026-12-23
+
+### New
+
+- **Import a whole music folder.** Add Music now recognizes the albums in a folder, shows track counts and destinations before you commit, and lets you choose which albums to add.
+- Choose original folder names or suggested names during import, and pick a local image or match a cover online for each album.
+- Local album details open in a right-hand panel; select a track to view its details and return to the album. Change Cover now offers both a local image and an online match.
+
+### Improved
+
+- Adding local music, podcasts, audiobooks or videos now explains whether files will be copied or moved and shows their original and resulting paths.
+
 This file covers user-visible changes to PodBuddy. Earlier builds and their
 release notes are available on the Releases page.
 
