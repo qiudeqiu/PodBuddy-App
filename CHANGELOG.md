@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.22.5] — 2026-12-30
+
+### New
+
+- **Recognize unclear songs by sound in iPod Cover Repair.** After a cover lookup by song information fails, PodBuddy can identify the audio on the iPod and match a cover after you confirm.
+
+### Improved
+
+- Renamed Cover Repair to iPod Cover Repair.
+- The iPod Cover Repair scan is free and only reads the iPod library, and it lists tracks that cannot be identified from their song information. Cover matching and sound recognition are Pro features.
+- When adding a folder, the import preview now lists files that cannot be identified from their song information; the result dialog also lists tracks that were not matched.
+
 ## [1.22.4] — 2026-12-29
 
 ### New
