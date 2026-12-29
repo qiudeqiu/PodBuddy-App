@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.22.4] — 2026-12-29
+
+### New
+
+- **Recognize songs by sound.** Pro’s “Smart match covers & metadata” can now identify audio files that are incorrectly named, then match their covers and metadata.
+
+### Improved
+
+- Refined the spacing on the Pro benefit cards and updated the description of Smart match covers & metadata.
+
 ## [1.22.3] — 2026-12-23
 
 ### Improved
