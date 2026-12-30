@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.22.6] — 2026-12-30
+
+### Improved
+
+- Clarified the wording in iPod Cover Repair and the folder import preview so instructions and match results are easier to understand.
+
 ## [1.22.5] — 2026-12-30
 
 ### New
